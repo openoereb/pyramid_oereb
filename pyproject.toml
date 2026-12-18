@@ -89,7 +89,7 @@ dev = [
     "pyflakes==4.1.0",
     "pycodestyle==2.15.0",
     "Sphinx==7.4.7",
-    "sphinx_rtd_theme==3.1.0",
+    "sphinx_rtd_theme==3.1.1",
     "psycopg2==2.9.13",
     "mccabe==0.7.0",
     "c2c.template==2.6.1",
