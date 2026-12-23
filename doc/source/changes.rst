@@ -6,6 +6,12 @@ Changes/Hints for migration
 This chapter will give you hints on how to handle version migration, in particular regarding what you may need
 to adapt in your project configuration, database etc. when upgrading to a new version.
 
+Version 2.6.2
+-------------
+Maintenance release:
+
+* Library upgrades (lxml, sphinx-rtd-theme, pypdf)
+
 Version 2.6.1
 -------------
 Feature and maintenance release:

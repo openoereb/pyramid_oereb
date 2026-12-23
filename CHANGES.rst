@@ -5,6 +5,10 @@ Notes:
 ------
 - This python package specifies the version numbers only of directly imported python packages. This approach may result in a build failure of older versions of the project if incompatibilities arise between imported packages over time. The build process of the master branch is regularly tested in an automatic process.
 
+2.6.2
+-----
+- Library upgrades (lxml, sphinx-rtd-theme, pypdf)
+
 2.6.1
 -----
 - Library upgrades (c2c-template, pillow, pytest, flake8, pyflakes, pypdf, urllib3, geolink-formatter)
